@@ -38,7 +38,7 @@
 %define deviceinfo_bootimg_os_patch_level 0
 %define deviceinfo_bootimg_header_version 0
 
-Version:        7.3.3
+Version:        7.4.0
 Release:        1
 
 Provides:       droid-hal-victara-kernel
